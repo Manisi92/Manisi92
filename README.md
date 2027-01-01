@@ -24,8 +24,6 @@ The projects I'm most proud of.
 
 🚀 [**SpaceX-Machine-Learning-Prediction**](https://github.com) - Predictive machine learning pipeline to estimate Falcon 9 first-stage landing success
 
-♿ [**AccessMap---Disability-App**](https://github.com) - Flutter-based mobile app offering accessible navigation with Google Maps, voice recognition, and text-to-speech
-
 📊 [**eu-youth-employment-analytics**](https://github.com) - Interactive data analytics dashboard exploring youth employment statistics across Europe
 
 🏠 [**Real-Estate-Price-Prediction**](https://github.com) - Data science & regression modeling project to forecast housing prices
@@ -64,12 +62,13 @@ Scalable web applications, monitoring tools, and backend architectures.
 
 ---
 
-## 📱 Mobile & Impact Apps
+## 🛠️ Health & Analytics Applications
 
-Software designed with accessibility and everyday utility in mind.
+Software designed for everyday utility, monitoring, and data visualization.
 
 🩺 [**IBD-Helper**](https://github.com) - Health-focused tool tailored for Inflammatory Bowel Disease management
 
-♿ [**AccessMap---Disability-App**](https://github.com) - Step-by-step accessible routing app built with Flutter for people with disabilities
-
 📈 [**BusinessPerformanceMonitor**](https://github.com) - Java application for tracking and analyzing key business performance metrics
+
+📉 [**AdvancedAnalyticsDashboard**](https://github.com) - JavaScript dashboard for interactive reporting and data visualization
+
